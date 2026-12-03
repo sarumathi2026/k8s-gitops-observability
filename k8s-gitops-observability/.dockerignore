@@ -1,0 +1,8 @@
+.git
+.github
+k8s
+argocd
+scripts
+app/tests
+**/__pycache__
+*.md
