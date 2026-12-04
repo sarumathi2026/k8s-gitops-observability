@@ -63,7 +63,8 @@ jobs:
           docker push "$IMAGE:$GITHUB_SHA"
 
       - name: Point the Kubernetes manifest at the new image
-        run: sed -i "s|newTag: .*|newTag: ${GITHUB_SHA}|" k8s/base/kustomization.yaml
+        run: |
+          sed -i "s|newTag: .*|newTag: ${GITHUB_SHA}|" k8s/base/kustomization.yaml
 
       - name: Commit the change (Argo CD will deploy it)
         run: |
