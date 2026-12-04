@@ -10,4 +10,4 @@ resources:
 images:
   - name: app-image
     newName: ghcr.io/sarumathi2026/k8s-gitops-observability
-    newTag: latest # the CI pipeline rewrites this line with the commit SHA
+    newTag: 9f23a20c845e17c1dce1ac1a411ab3a5c2805b22
